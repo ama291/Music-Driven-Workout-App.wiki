@@ -18,7 +18,15 @@ You should now be able to build the app and run it on your device. You may need 
 When opening the app, the user is presented with a login page. _Currently you can give a user id in the username field and that user will be used._ Each button on the main menu corresponds to a different section of the application.
 
 ## Workouts
-The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. _Theme?_ Submitting this page will make an API request, submitting these parameters, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. The Workout Summary page will display this information. Pressing the begin workout button will bring the user to the Exercise page, where the user will be shown the exercise name _and description_ and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. When the workout is complete, the user is shown a summary of the workouts completed, and has the ability to save this workout to their account.
+The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. _Theme?_ 
+
+Submitting this page will make an API request, submitting these parameters, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. 
+
+The Workout Summary page will display this information. Pressing the begin workout button make an API request to start the workout for the current user.
+
+The user is brought to the Exercise page, where the user will be shown the exercise name _and description_ and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
+
+When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
 
 # Server Structure
 Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
