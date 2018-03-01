@@ -15,6 +15,9 @@ Click on the Music-Driven-Workout-App project on the top of the folder view and 
 You should now be able to build the app and run it on your device. You may need to go to Settings->General->Device Management and accept the certificate for the Apple ID.
 
 # Using The App
+When opening the app, the user is presented with a login page. _Currently you can give a user id in the username field and that user will be used._ Each button on the main menu corresponds to a different section of the application.
+
+For the workouts section, the user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select either from a group of Categories or Muscle Groups, 
 
 # Server Structure
 Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
