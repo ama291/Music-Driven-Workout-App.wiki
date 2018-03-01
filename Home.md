@@ -1,5 +1,5 @@
 # How The Application Works
-We built an iOS front end in Swift
+We built an iOS front end in Swift. The front end makes requests to our Flask API, which then runs the necessary Python scripts to perform various functionality and read/modify the database.
 
 # Installing The App
 Because we do not have a $99 Apple Developer account and cannot list the app on the App Store, you need to build the application for your device and sign it manually.
