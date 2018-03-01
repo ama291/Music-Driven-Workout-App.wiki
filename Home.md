@@ -15,6 +15,9 @@ You should now be able to build the app and run it on your device. You may need 
 
 # Server Structure
 Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
+
 For development purposes, we have configured Continuous Integration through Jenkins at http://138.197.49.155:7777. We have multiple jobs configured to help with server administration, such as an automatic rebuild of the server upon a push to the master branch.
+
 The server hosts our Flask app. Our API with documentation can be found at http://138.197.49.155:8000, and the database API route is isolated at http://138.197.49.155:5000
+
 The iOS front end works by making requests to both of these APIs, taking in user input and displaying the results accordingly.
