@@ -1,5 +1,7 @@
 # Installing The App
 
+Because we do not have a $99 Apple Developer account and cannot list the app on the App Store, you need to build the application for your device and sign it manually.
+
 Open the project file ```iOS/Music-Driven-Workout-App/Music-Driven-Workout-App.xcodeproj``` in XCode
 
 Plug in your device and make sure you can select it as a build target:
