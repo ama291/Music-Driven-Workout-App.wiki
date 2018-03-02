@@ -34,6 +34,9 @@ From the main menu, the user can select "Goals" and will be taken to the main Go
 
 ## Themes
 
+When you log into the app and reach the Main Menu, the user can click "Themes" to look at current themes in the database populated in a new page. On the Themes page, a user can click "Add Theme" to jump to a page to enter a theme name and some input in the Spotify search bar. The user can click the Back button in the top right of the page to return to the previous page of his/her list of themes. The user can also click "Save Theme" to return to the list of current Themes, but the current addTheme() functionality does not yet work (the new theme won't be added to the user's list of themes). This will likely be implemented in the near future.
+
+
 # Server Structure
 Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
 
