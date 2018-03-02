@@ -31,15 +31,15 @@ When opening the app, the user is presented with a login page that has one butto
 ## Workouts
 The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. Themes is currently not integrated into the workout process yet, but will be done as future extension work.  
 
-Submitting this page will make an API request, submitting these parameters, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. The user can hit 'Pause' to pause the song, and 'Play' to resume it; hitting play while it is already playing and pause while it is already paused will not cause the song to change its playback state.  
+These inputs will be used as parameters for an API request, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. The user can hit 'Pause' to pause the song and exercise, and 'Play' to resume it; hitting play while it is already playing and pause while it is already paused will not cause the song to change its playback state.
 
-The Workout Summary page will display this information. Pressing the begin workout button make an API request to start the workout for the current user.
+The Workout Summary page will display information about the workout, at which point the user can decide if they want to begin the workout (pressing back to go to the previous page otherwise). Pressing the begin workout button make an API request to start the workout for the current user.
 
 The user is brought to the Exercise page, where the user will be shown information about the exercise and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
 
 Currently, at the start of the workout, all songs for the first exercise are loaded into the play queue, and those songs will be played out to completion, no matter where you move to in the app. What we still need to do is clear out the queue when moving to the next exercise in the workout (either from a skip or because the exercise time was up) and refill the queue with the songs of the new exercise. The Spotify iOS SDK use to have this functionality but it has since been removed, and we are still trying to figure out a workaround. In general, there has been frustrations with the Spotify iOS SDK due to changing/removing functionality in current releases and poor documentation.
 
-Right now, when the workout is complete the app closes, as we still need to finish the interface for saving a workout. Once that is done, when the workout is complete, it will be stopped via the API call, and the user is shown a summary of the workout and given the option to save this workout to their account.
+Right now, when the workout is complete the app closes, as we still need to finish the interface for saving a workout. Once that is done, when the workout is complete, it will be stopped via the API call, and the user is shown a summary of the workout and given the option to save this workout to their account, which can then be accessed from a button on the main menu.
 
 ## Fitness Tests and Calibration
 
