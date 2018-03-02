@@ -18,9 +18,9 @@ You should now be able to build the app and run it on your device. You may need 
 When opening the app, the user is presented with a login page that has one button. The user must click the button once and wait for the safari page for the Spotify login to completely load. Then once it is fully loaded they must log in with their Spotify information (username and password); the user must wait for the Safari page (and cannot click the "Continue" button that may briefly appear). If their account is not Spotify Premium then they can still log in but they will not be able to play music from Spotify. After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they input valid, positive integers for Height, Weight, and Year. 
 
 ## Workouts
-The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. _Theme?_ 
+The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. Themes is currently not integrated into the workout process yet, but will be done as future extension work.  
 
-Submitting this page will make an API request, submitting these parameters, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. 
+Submitting this page will make an API request, submitting these parameters, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. The user can hit 'Pause' to pause the song, and 'Play' to resume it; hitting play while it is already playing and pause while it is already paused will not cause the song to change its playback state.  
 
 The Workout Summary page will display this information. Pressing the begin workout button make an API request to start the workout for the current user.
 
@@ -30,7 +30,7 @@ When the workout is complete, the workout will be stopped via the API call, and 
 
 ## Goals
 
-From the main menu, the user can select "Goals" and will be taken to the main Goals page, where they will be able to see a list of their goals as they are in the database. They can go back to the main menu from there by hitting the "Back" button, or they can proceed to the "Add Goals" page by hitting "Add Goal". This page allows the user to input text for a new goal, but the user cannot save that goal to the database. This will most likely be integrated as future extension work. 
+From the main menu, the user can select "Goals" and will be taken to the main Goals page, where they will be able to see a list of their goals as they are in the database. They can go back to the main menu from there by hitting the "Back" button, or they can proceed to the "Add Goals" page by hitting "Add Goal". This page allows the user to input text for a new goal, but the user cannot save that goal to the database (through an API call). This will most likely be integrated as future extension work. They can still use our existing API routes to add goals if they wish. 
 
 ## Themes
 
