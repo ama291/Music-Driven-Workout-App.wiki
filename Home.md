@@ -24,29 +24,37 @@ Click on the Music-Driven-Workout-App project on the top of the folder view and 
 You should now be able to build the app and run it on your device. You may need to go to Settings->General->Device Management and accept the certificate for the Apple ID.
 
 # Using The App
-When opening the app, the user is presented with a login page that has one button. The user must click the button once and wait for the safari page for the Spotify login to completely load. Then once it is fully loaded they must log in with their Spotify information (username and password); the user must wait for the Safari page (and cannot click the "Continue" button that may briefly appear). The user must have a Spotify Premium account to play music from Spotify. Larissa has Spotify Premium and has made her account available for testing. Please use the username cloptla and password softcon when logging in.
-
-After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they input valid, positive integers for Height, Weight, and Year. Please note that the information related to Larissa's account is already in the database, so using her account will bring you to the main menu.
-
+When opening the app, the user is presented with a login page that has one button. The user must click the button once and wait for the safari page for the Spotify login to completely load. Then once it is fully loaded they must log in with their Spotify information (username and password); the user must wait for the Safari page (and cannot click the "Continue" button that may briefly appear). If their account is not Spotify Premium then they can still log in but they will not be able to play music from Spotify. After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they input valid, positive integers for Height, Weight, and Year. 
 
 # Features
 
 ## Workouts
 The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. Themes is currently not integrated into the workout process yet, but will be done as future extension work.  
 
-These inputs will be used as parameters for an API request, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. The user can hit 'Pause' to pause the song and exercise, and 'Play' to resume it; hitting play while it is already playing and pause while it is already paused will not cause the song to change its playback state.
+Submitting this page will make an API request, submitting these parameters, and the API will return the suggested workout, paired with recommended songs based on the workout from Spotify. The user can hit 'Pause' to pause the song, and 'Play' to resume it; hitting play while it is already playing and pause while it is already paused will not cause the song to change its playback state.  
 
-The Spotify API is used to make music recommendations based on a set of seeds and a target bpm. The API allows us to input up to 5 seeds and each seed can be an artist or a track or a genre. We extract these seeds by first checking if the user has themes set (currently not integrated into the app). If they have themes, we use the themes as input seeds. A theme can be either an artist or a track or a genre. If the user does not have any themes, we check if they have a private playlist with workout or Workout in the title. When logging in via Spotify, the user gives our app authorization to look at their private playlists. If they have multiple such workout playlists, we pick one randomly and get up to 3 artists randomly from this playlist. Similarly we get up to two different tracks randomly from the playlist. If the user does not have any workout playlists, we
-pull a random playlist from the workout category on Spotify and use it to get up to 3 artists and up to 2 tracks as before. Please note that Larissa only has one private workout playlist comprised of all Latin music, so when using her account you will likely only get Latin music for the workout. Once themes are integrated, the user will have more flexibility to get variety in music recommendations. The user can also get more variety in music recommendations if they create various private workout playlists on their account.  
-
-We also input a target bpm when getting music recommendations from the Spotify API. We need the bpm to match the rpm but the rpm itself is usually too low to use as a reasonable bpm for the songs. We calculate the target bpm for each exercise by assigning a maximum beats per minute to each category and then picking an even multiple of the rpm that is closest to but still under this maximum bpm. If there is no even multiple of rpm that is below the maximum bpm, we assign the rpm as the bpm.
-We determine the maximum bpm for each category through looking at research on the matching music to different exercises.
-
-The Workout Summary page will display the returned workout, giving the user an opportunity to review the workout before deciding to begin (they can also go back to the previous page). Pressing the begin workout button will make an API request to start the workout for the current user.
+The Workout Summary page will display this information. Pressing the begin workout button make an API request to start the workout for the current user.
 
 The user is brought to the Exercise page, where the user will be shown the exercise name _and description_ and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
 
 When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
+
+## Fitness Tests and Calibration
+
+### Description
+
+In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In _calibrating_ an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the _fitness test_, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional 
+
+#### Changes
+
+### Acceptance tests
+
+### Who did what
+
+Lucy and Gregory were working on this feature. In the beginning of this iteration, Lucy added back end functionality for the Calibration feature, and Gregory improved the frequency detection algorithm. The second week of this iteration, we worked together to complete the front end for the calibration and fitness test features.
+
+
+
 
 ## Goals, Themes, and Competitions
 
