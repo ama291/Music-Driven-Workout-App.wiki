@@ -43,12 +43,17 @@ Example of input to test the Themes UI:
    - Clicking the "Save Theme" or the Back button should return the user to their current list of Themes in the database
 
 Example of input to test the Goals UI:
-- On the Main Menu, click on the Goals Button
+- After logging in, on the Main Menu, click on the Goals Button
 - Redirects user to a view of his/her current goals
-   - Clicking on the back button on the top right corner should return the user to the Main Menu
-- Clicking "Add Goal" redirects user to a page with input fields for Goal Name and Goal description
+   - Clicking on the back button on the top right corner should return the user back to the Main Menu
+- Clicking "Add Goal" takes user to a page with input fields for Goal Name and Goal description
 - The user can enter inputs into these fields but the new Goal will not be added to the user's database of Goals at the moment
-   - Clicking the "Save Goal" button or the Back button at the top right corner should return the user to their current list of Goals in the database
+   - Clicking the Back button at the top right corner of the "Add Goal" screen should return the user back to their current list of Goals in the database
+
+Acceptance tests for Spotify integration:
+- clicking "login" on the first screen of the app will bring you to the Spotify validation page in Safari; user can log in with Spotify premium credentials (or Facebook/normal Spotify credentials, but they will not be able to play any tracks from Spotify)
+- After logging in and saying "Okay" to connecting our app to user's Spotify account, user gets directed to "Continue" screen and presses the continue button, which takes them to the main menu or to "create user" screen depending on if their Spotify username is associated with a registered user in our database
+- User can play and pause songs while working out
 
 ## Changes
 
@@ -58,8 +63,8 @@ We worked closely with the Workouts and Frontend teams to add Spotify functional
 
 ## Who Did What
 
-Julia worked on the Goals UI, ensuring that users could see their current goals as they are in the database in the main "Goals" page, that they could easily navigate from the Goals page back to the main menu as well as to an Add Goals page. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their spotify username is connected to an existing user in the database. She also worked on adding pausing, resuming, and skipping (i.e. playing a different track than currently) functionality for Spotify tracks that the user listens to while working out. Jessica worked on the UI for Themes (ThemesMenuViewController and ThemesAddViewController) to allow a user to navigate between their list of current themes in the database, the Add Theme page, and the main menu. Jessica is also working on integrating the API routes, add/removeTheme and add/removeGoal, with the UI and will likely have it functioning in the near future.
-
+Julia worked on the Goals and Themes UIs, ensuring that users could see their current goals/themes as they are in the database in the main "Goals" and "Themes pages, that they could easily navigate from the Goals/Themes pages back to the main menu as well as to Add Goals/Add Themes pages. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their Spotify username is connected to an existing user in the database. She also worked on adding pausing, resuming, and skipping (i.e. playing a different track than currently; this function was written and tested though not currently integrated with the workouts process) functionality for Spotify tracks that the user listens to while working out. 
+Jessica worked on the UI for Themes (ThemesMenuViewController and ThemesAddViewController) to allow a user to navigate between their list of current themes in the database, the Add Theme page, and the main menu. Jessica is also working on integrating the API routes, add/removeTheme and add/removeGoal, with the UI and will try to have it functioning in the near future.
 
 # Server Structure
 Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
