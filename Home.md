@@ -63,7 +63,7 @@ Additionally, we did not implement a rendering of a verbal description of each e
 #### Known bugs
 
 * If there are no exercises in the database for a given combination of category and equipment, then an empty list is returned on the next page and the user must go back to restart.
-* The Python backend function assumes that the user selects a non-empty list of tracked exercises, and we realized this too late to fix it. Since we need to allow the user to select no tracked exercises their first time using the app, we fixed this by hard-coding that a certain exercise (id = 144) would be chosen if they don’t choose any tracked exercises. 
+* The Python backend function assumes that the user selects a non-empty list of tracked exercises, and we realized this too late to fix it. Since we need to allow the user to select no tracked exercises their first time using the app, we fixed this by hard-coding that a certain exercise (`id = 144`) would be chosen if they don’t choose any tracked exercises. 
 * We did not finish implementing segues for all of the “back” buttons. We need to pass variables to the previous scene if a user chooses to go back, but we have not done this.
 * Loading the Checkpoint page is really slow, and we think it may be a bug in our code.
 * There are a number of issues with rendering, including the distorted workout image.
@@ -79,8 +79,6 @@ You can test our features by interacting with the app on your phone. Try pressin
 ### Who did what
 
 Lucy and Gregory were working on this feature. In the beginning of this iteration, Lucy added back end functionality for the Calibration feature, and Gregory improved the frequency detection algorithm. The second week of this iteration, we worked together to complete the front end for the calibration and fitness test features.
-
-
 
 
 ## Goals, Themes, and Competitions
