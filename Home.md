@@ -35,7 +35,9 @@ Submitting this page will make an API request, submitting these parameters, and 
 
 The Workout Summary page will display this information. Pressing the begin workout button make an API request to start the workout for the current user.
 
-The user is brought to the Exercise page, where the user will be shown the exercise name _and description_ and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
+The user is brought to the Exercise page, where the user will be shown information about the exercise and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
+
+Currently, at the start of the workout, all songs for the first exercise are loaded into the play queue, and those songs will be played out to completion, no matter where you move to in the app. What we still need to do is clear out the queue when moving to the next exercise in the workout (either from a skip or because the exercise time was up) and refill the queue with the songs of the new exercise. The Spotify iOS SDK use to have this functionality but it has since been removed, and we are still trying to figure out a workaround. In general, there has been frustrations with the Spotify iOS SDK due to changing functionality in current releases and poor documentation.
 
 When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
 
