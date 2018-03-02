@@ -30,7 +30,7 @@ When the workout is complete, the workout will be stopped via the API call, and 
 
 ## Goals
 
-From the main menu, the user can select "Goals" and will be taken to the main Goals page, where they will be able to see a list of their goals as they are in the database. They can go back to the main menu from there by hitting the "Back" button, or they can proceed to the "Add Goals" page by hitting "Add Goal". This page allows the user to input text for a new goal, but the user cannot save that goal to the database (through an API call). This will most likely be integrated as future extension work. They can still use our existing API routes to add goals if they wish. 
+From the main menu, the user can select "Goals" and will be taken to the main Goals page, where they will be able to see a list of their goals exactly as they are in the database. They can go back to the main menu from there by hitting the "Back" button, or they can proceed to the "Add Goals" page by hitting "Add Goal". This page allows the user to input text for a new goal, but the user cannot save that goal to the database. This will most likely be integrated as future extension work. They can still use our existing API routes to add goals and remove goals if they wish, this just cannot be done currently through the app. 
 
 ## Themes
 
