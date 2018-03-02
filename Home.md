@@ -35,9 +35,7 @@ Submitting this page will make an API request, submitting these parameters, and 
 
 The Workout Summary page will display this information. Pressing the begin workout button make an API request to start the workout for the current user.
 
-The user is brought to the Exercise page, where the user will be shown information about the exercise and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
-
-Currently, at the start of the workout, all songs for the first exercise are loaded into the play queue, and those songs will be played out to completion, no matter where you move to in the app. What we still need to do is clear out the queue when moving to the next exercise in the workout (either from a skip or because the exercise time was up) and refill the queue with the songs of the new exercise. The Spotify iOS SDK use to have this functionality but it has since been removed, and we are still trying to figure out a workaround. In general, there has been frustrations with the Spotify iOS SDK due to changing functionality in current releases and poor documentation.
+The user is brought to the Exercise page, where the user will be shown the exercise name _and description_ and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
 
 When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
 
@@ -45,7 +43,12 @@ When the workout is complete, the workout will be stopped via the API call, and 
 
 ### Description
 
-In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In _calibrating_ an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the _fitness test_, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional 
+In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In _calibrating_ an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the _fitness test_, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional exercises are recommended randomly from the user's category of choice. Their rates are saved to the database and they are given an option of tracking the exercise. In working out, the rate used for choosing the music is determined by:
+
+1. If there is a calibration time for this user, that is used.
+2. If not, if there are fitness test times for this user, then the average of these is used, scaled by a certain percentage (around 80%) since.
+3. If not, if there are calibration or fitness test times for other users, then an average of these is used, with a scale applied for the fitness tests.
+4. If not, then a default value chosen based on external research by Larissa and Manasvi is used.
 
 #### Changes
 
@@ -54,7 +57,6 @@ In this iteration, we finished implementing a back end for the calibration featu
 ### Who did what
 
 Lucy and Gregory were working on this feature. In the beginning of this iteration, Lucy added back end functionality for the Calibration feature, and Gregory improved the frequency detection algorithm. The second week of this iteration, we worked together to complete the front end for the calibration and fitness test features.
-
 
 
 
