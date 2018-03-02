@@ -15,7 +15,7 @@ Click on the Music-Driven-Workout-App project on the top of the folder view and 
 You should now be able to build the app and run it on your device. You may need to go to Settings->General->Device Management and accept the certificate for the Apple ID.
 
 # Using The App
-When opening the app, the user is presented with a login page. _Currently you can give a user id in the username field and that user will be used._ Each button on the main menu corresponds to a different section of the application.
+When opening the app, the user is presented with a login page that has one button. The user must click the button once and wait for the safari page for the Spotify login to completely load. Then once it is fully loaded they must log in with their Spotify information (username and password); the user must wait for the Safari page (and cannot click the "Continue" button that may briefly appear). If their account is not Spotify Premium then they can still log in but they will not be able to play music from Spotify. After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they input valid, positive integers for Height, Weight, and Year. 
 
 ## Workouts
 The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. _Theme?_ 
@@ -27,6 +27,12 @@ The Workout Summary page will display this information. Pressing the begin worko
 The user is brought to the Exercise page, where the user will be shown the exercise name _and description_ and a timer will begin with a song playing from Spotify. Here the user is expected to perform the workout along with the song and timer. The user has the option to pause/play during the workout, and skip an exercise. The user can also quit the workout, at which point an API request will be made to stop the current workout. 
 
 When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
+
+## Goals
+
+From the main menu, the user can select "Goals" and will be taken to the main Goals page, where they will be able to see a list of their goals as they are in the database. They can go back to the main menu from there by hitting the "Back" button, or they can proceed to the "Add Goals" page by hitting "Add Goal". This page allows the user to input text for a new goal, but the user cannot save that goal to the database. This will most likely be integrated as future extension work. 
+
+## Themes
 
 # Server Structure
 Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
