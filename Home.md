@@ -67,6 +67,16 @@ The workout class has been updated to also take in the accessToken that is requi
 
 ### Acceptance tests
 
+Once logged in and authenticated with Spotify, click on the Workout! button.
+
+Select either from Categories or Muscle Groups, for example "Neck" and "Traps". Scroll down (there is a known bug that the view does not resize properly for Category) and select from Equipment, for example "Body Only". Select a Duration in minutes from the slider, for example 10, and choose a difficulty, for example Beginner.
+
+Press Get Workout and the exercise summary page will display, with the names of the exercises in the workout.
+
+Pressing Begin Workout will go to the exercise page, displaying the exercise name and image, and the corresponding music will play. The song and workout timer can be paused and resumed. An exercise can be skipped if desired.
+
+Once the exercise is complete, or the quit button is pressed, the app will terminate.
+
 ### Who did what
 
 Manasvi wrote the unit tests for the music recommendation related functions. Manasvi worked on adding target bpm to the database and calculating the bpm from the rpm. Larissa worked on getting recommendations from the Spotify API and worked with the front end team on playback via the Spotify iOS SDK.
