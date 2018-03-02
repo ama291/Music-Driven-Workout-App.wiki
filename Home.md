@@ -28,46 +28,11 @@ The user is brought to the Exercise page, where the user will be shown the exerc
 
 When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
 
-## Goals
+## Goals, Themes, and Competitions
 
-From the main menu, the user can select "Goals" and will be taken to the main Goals page, where they will be able to see a list of their goals exactly as they are in the database. They can go back to the main menu from there by hitting the "Back" button, or they can proceed to the "Add Goals" page by hitting "Add Goal". This page allows the user to input text for a new goal, but the user cannot save that goal to the database. This will most likely be integrated as future extension work. They can still use our existing API routes to add goals and remove goals if they wish, this just cannot be done currently through the app. 
-
-## Themes
+From the main menu, the user can select "Goals" and will be taken to the main Goals page, where they will be able to see a list of their goals exactly as they are in the database. They can go back to the main menu from there by hitting the "Back" button, or they can proceed to the "Add Goals" page by hitting "Add Goal". This page allows the user to input text for a new goal, but the user cannot save that goal to the database. This will most likely be integrated as future extension work. They can still use our existing API routes to add goals and remove goals if they wish, this just cannot be done currently through the app.
 
 When you log into the app and reach the Main Menu, the user can click "Themes" to look at current themes in the database populated in a new page. On the Themes page, a user can click "Add Theme" to jump to a page to enter a theme name and some input in the Spotify search bar. The user can click the Back button in the top right of the page to return to the previous page of his/her list of themes. The user can also click "Save Theme" to return to the list of current Themes, but the current addTheme() functionality does not yet work (the new theme won't be added to the user's list of themes). This will likely be implemented in the near future.
-
-
-# Server Structure
-Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
-
-For development purposes, we have configured Continuous Integration via a Jenkins instance at http://138.197.49.155:7777. We have multiple jobs configured to help with server administration, such as an automatic rebuild of the server with an email notification of the build status upon a push to the master branch.
-
-The server hosts our Flask app and SQLite database. Our API with documentation can be found at http://138.197.49.155:8000, and the database API route is isolated at http://138.197.49.155:5000/api/database/.
-
-
-# 4B Submission
-
-## Working Out
-
-### Description
-
-### Acceptance Tests
-
-### Changes
-
-### Who Did What
-
-## Fitness Test
-
-### Description
-
-### Acceptance Tests
-
-### Changes
-
-### Who Did What
-
-## Goals, Themes, and Competitions
 
 ### Description
 
@@ -85,3 +50,12 @@ We worked closely with the Workouts and Frontend teams to add Spotify functional
 ### Who Did What
 
 Julia worked on the Goals UI, ensuring that users could see their current goals as they are in the database in the main "Goals" page, that they could easily navigate from the Goals page back to the main menu as well as to an Add Goals page. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their spotify username is connected to an existing user in the database. She also worked on adding pausing, resuming, and skipping (i.e. playing a different track than currently) functionality for Spotify tracks that the user listens to while working out.
+
+
+# Server Structure
+Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
+
+For development purposes, we have configured Continuous Integration via a Jenkins instance at http://138.197.49.155:7777. We have multiple jobs configured to help with server administration, such as an automatic rebuild of the server with an email notification of the build status upon a push to the master branch.
+
+The server hosts our Flask app and SQLite database. Our API with documentation can be found at http://138.197.49.155:8000, and the database API route is isolated at http://138.197.49.155:5000/api/database/.
+
