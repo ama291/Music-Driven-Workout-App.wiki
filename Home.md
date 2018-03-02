@@ -1,6 +1,15 @@
 # How The Application Works
 We built an iOS front end in Swift. The front end makes requests to our Flask API, which then runs the necessary Python scripts to perform various functionality and read/modify the database.
 
+## Server Structure
+
+Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
+
+For development purposes, we have configured Continuous Integration via a Jenkins instance at http://138.197.49.155:7777. We have multiple jobs configured to help with server administration, such as an automatic rebuild of the server with an email notification of the build status upon a push to the master branch.
+
+The server hosts our Flask app and SQLite database. Our API with documentation can be found at http://138.197.49.155:8000, and the database API route is isolated at http://138.197.49.155:5000/api/database/.
+
+
 # Installing The App
 Because we do not have a $99 Apple Developer account and cannot list the app on the App Store, you need to build the application for your device and sign it manually.
 
@@ -17,6 +26,8 @@ You should now be able to build the app and run it on your device. You may need 
 # Using The App
 When opening the app, the user is presented with a login page that has one button. The user must click the button once and wait for the safari page for the Spotify login to completely load. Then once it is fully loaded they must log in with their Spotify information (username and password); the user must wait for the Safari page (and cannot click the "Continue" button that may briefly appear). If their account is not Spotify Premium then they can still log in but they will not be able to play music from Spotify. After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they input valid, positive integers for Height, Weight, and Year. 
 
+# Features
+
 ## Workouts
 The user can provide information according to their interests, and the application will provide an exercise plan with song recommendations. On the Workout Selection page, the user will select from a group of Categories or Muscle Groups, and then from a group of Equipment. The user will then select the desired difficulty and duration of the exercise. Themes is currently not integrated into the workout process yet, but will be done as future extension work.  
 
@@ -28,11 +39,11 @@ The user is brought to the Exercise page, where the user will be shown the exerc
 
 When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
 
-## Goals, Themes, and Competitions
+### Goals, Themes, and Competitions
 
 Users can view their current goals and themes by going to the "Goals" and "Themes" pages from the main menu. They can also go to the "Add Goal" and "Add Theme" pages, however, they cannot add goals and themes to the database (and thus cannot update them in the app). 
 
-## Acceptance Tests
+### Acceptance Tests
 
 Example of input to test the Themes UI:
 - On the Main Menu, click on the Themes Button
@@ -55,21 +66,14 @@ Acceptance tests for Spotify integration:
 - After logging in and saying "Okay" to connecting our app to user's Spotify account, user gets directed to "Continue" screen and presses the continue button, which takes them to the main menu or to "create user" screen depending on if their Spotify username is associated with a registered user in our database
 - User can play and pause songs while working out
 
-## Changes
+### Changes
 
 While we have the backend functionality for viewing, adding and deleting goals, themes, and competitions, and created API routes for viewing, adding and removing goals and themes that interact with the database, we only put viewing functionality into the iOS application, so they can view their current goals and themes. We did create pages for adding goals and themes, but these pages do not make API calls or save new information to the database. 
 We also did not implement competitions in the application, since it was low priority from the beginning, and there were higher priority tasks. 
 We worked closely with the Workouts and Frontend teams to add Spotify functionality to the app, creating the login screen and connecting it to API calls so that the user can login with Spotify only rather than having to login with Spotify and then enter a username and password that is associated with the app's database as well. We worked on playing, pausing, and switching tracks in the app.
 
-## Who Did What
+### Who Did What
 
 Julia worked on the Goals and Themes UIs, ensuring that users could see their current goals/themes as they are in the database in the main "Goals" and "Themes pages, that they could easily navigate from the Goals/Themes pages back to the main menu as well as to Add Goals/Add Themes pages. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their Spotify username is connected to an existing user in the database. She also worked on adding pausing, resuming, and skipping (i.e. playing a different track than currently; this function was written and tested though not currently integrated with the workouts process) functionality for Spotify tracks that the user listens to while working out. 
 Jessica worked on the UI for Themes (ThemesMenuViewController and ThemesAddViewController) to allow a user to navigate between their list of current themes in the database, the Add Theme page, and the main menu. Jessica is also working on integrating the API routes, add/removeTheme and add/removeGoal, with the UI and will try to have it functioning in the near future.
-
-# Server Structure
-Our server is currently hosted on a remote DigitalOcean box ```138.197.49.155```
-
-For development purposes, we have configured Continuous Integration via a Jenkins instance at http://138.197.49.155:7777. We have multiple jobs configured to help with server administration, such as an automatic rebuild of the server with an email notification of the build status upon a push to the master branch.
-
-The server hosts our Flask app and SQLite database. Our API with documentation can be found at http://138.197.49.155:8000, and the database API route is isolated at http://138.197.49.155:5000/api/database/.
 
