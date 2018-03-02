@@ -39,7 +39,7 @@ The user is brought to the Exercise page, where the user will be shown the exerc
 
 When the workout is complete, the workout will be stopped via the API call, and the user is shown a summary of the workouts completed. The user has the ability to save this workout to their account if desired.
 
-### Goals, Themes, and Competitions
+## Goals, Themes, and Competitions
 
 Users can view their current goals and themes by going to the "Goals" and "Themes" pages from the main menu. They can also go to the "Add Goal" and "Add Theme" pages, however, they cannot add goals and themes to the database (and thus cannot update them in the app). 
 
