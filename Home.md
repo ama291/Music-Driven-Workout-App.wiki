@@ -73,9 +73,9 @@ Select either from Categories or Muscle Groups, for example "Neck" and "Traps". 
 
 Press Get Workout and the exercise summary page will display, with the names of the exercises in the workout.
 
-Pressing Begin Workout will go to the exercise page, displaying the exercise name and image, and the corresponding music will play. The song and workout timer can be paused and resumed. An exercise can be skipped if desired.
+Pressing Begin Workout will go to the exercise page, displaying the exercise name and image, and the corresponding music will play. The song and workout timer can be paused and resumed. An exercise can be skipped if desired (but the Spotify song will not skip due to complications with the API, which we are currently working on solving).
 
-Once the exercise is complete, or the quit button is pressed, the app will terminate.
+Once the exercise is complete, or the quit button is pressed, the app will terminate (when we finalize the save workouts interface, this action will no longer happen and the workout can be saved).
 
 ### Who did what
 
