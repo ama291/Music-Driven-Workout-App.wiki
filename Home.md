@@ -28,6 +28,10 @@ When opening the app, the user is presented with a login page that has one butto
 
 After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they input valid, positive integers for Height, Weight, and Year. Please note that the information related to Larissa's account is already in the database, so using her account will bring you to the main menu.
 
+### Who did what
+
+Alex worked on additional server configuration and the modification of API routes. Chris worked on creating the visual scenes for the iOS UI. Both Alex and Chris worked on the core aspects of the front end - API HTTP requests, JSON parsing, and the displaying of data in the UI, with a focus on the Workouts scenes.
+
 # Features
 
 ## Workouts
