@@ -30,7 +30,7 @@ After logging in and saying "Okay" to connecting Spotify with our app, a pop up 
 
 ### Who did what
 
-Alex worked on additional server configuration and the modification of API routes. Chris worked on creating the visual scenes for the iOS UI. Both Alex and Chris worked on the core aspects of the front end - API HTTP requests, JSON parsing, and the displaying of data in the UI, with a focus on the Workouts scenes.
+Alex worked on additional server configuration and the modification of API routes. Chris worked on creating the visual scenes for the iOS UI, creating and designing most of the scenes. Both Alex and Chris worked on the core aspects of the front end - API HTTP requests, JSON parsing, View data sharing, and the displaying of data in the UI, with a focus on the Workouts scenes. Alex worked on Login, Work Selection, Work Summary, and Work Exercise. Chris worked on Login, Main Menu, and Work Summary.
 
 # Features
 
