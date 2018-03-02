@@ -85,18 +85,40 @@ Manasvi wrote the unit tests for the music recommendation related functions. Man
 
 ### Description
 
-In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In _calibrating_ an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the _fitness test_, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional 
+In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In _calibrating_ an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the _fitness test_, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional exercises are recommended from the category of their choice. When the user is working out, a rate for each exercised is used to determine the tempo of music to be recommended, determined by the following algorithm:
+
+1. If the user has a calibration saved for this exercise, then this rate is used.
+2. If not, if the user has fitness tests for this exercise, then these times are used, scaled by a factor (around 80%) to account for how they may be pushing themselves harder in a 60 second fitness test than they want to be in the entire duration of a workout.
+3. If not, if there are calibration or fitness test results for other users for this exercise in the database, then a weighted average of these is used to determine the rate, again with a scale for the fitness test.
+4. There is a default value for each exercise in the database, chose by Larissa and Manasvi based on external research. This is used if there are no saved test results for a given exercise.
+
+A multiple of this rate is then passed to the spotify API to determine the rate of the workout. 
 
 #### Changes
 
+At the beginning of this iteration, we had planned to implement a heart rate feature for cardio workouts, where the UI would have a display to reward the user for maintaining their target heart rate. We decided not to implement this feature. 
+
+Additionally, we did not implement a rendering of a verbal description of each exercise in the exercise description slide. There was initially an issue with loading the guide into the database, since the text was not in the proper format, and we didn’t have time to add it and render.
+
+#### Known bugs
+
+* If there are no exercises in the database for a given combination of category and equipment, then an empty list is returned on the next page and the user must go back to restart.
+* The Python backend function assumes that the user selects a non-empty list of tracked exercises, and we realized this too late to fix it. Since we need to allow the user to select no tracked exercises their first time using the app, we fixed this by hard-coding that a certain exercise (id = 144) would be chosen if they don’t choose any tracked exercises. 
+* We did not finish implementing segues for all of the “back” buttons. We need to pass variables to the previous scene if a user chooses to go back, but we have not done this.
+* Loading the Checkpoint page is really slow, and we think it may be a bug in our code.
+* There are a number of issues with rendering, including the distorted workout image.
+
+#### Plans for Tuesday
+
+We hope to fix these bugs, if possible, by tuesday, and additionally add the guide to the database and render it, and make some improvements to the attractiveness of the UI.
+
 ### Acceptance tests
+
+You can test our features by interacting with the app on your phone. Try pressing the buttons in any order, keeping in mind that there are some buttons we know don’t work (i.e., the back buttons where information needs to be saved). You can test the frequency detection algorithm by moving your phone in a relatively regular pattern for the duration of the test.
 
 ### Who did what
 
 Lucy and Gregory were working on this feature. In the beginning of this iteration, Lucy added back end functionality for the Calibration feature, and Gregory improved the frequency detection algorithm. The second week of this iteration, we worked together to complete the front end for the calibration and fitness test features.
-
-
-
 
 ## Goals, Themes, and Competitions
 
