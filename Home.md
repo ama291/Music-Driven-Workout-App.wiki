@@ -28,7 +28,7 @@ When opening the app, the user is presented with a login page that has one butto
 
 After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they input valid, positive integers for Height, Weight, and Year. 
 
-Please note that the information related to Larissa's account is already in the database, so using her account will bring you directly to the main menu. If you do choose to use a different account (another reminder it must be Spotify Premium to work for playback), there was a bug that we didn't notice until Friday in going from the "Create User" page to the main menu that must have been introduced during a merge (as we had this functionality working on a different branch). This bug has since been resolved.
+Please note that the information related to Larissa's account is already in the database, so using her account will bring you directly to the main menu. If you do choose to use a different account (another reminder it must be Spotify Premium to work for playback), there was a bug that we didn't notice until Friday in going from the "Create User" page to the main menu that must have been introduced during a merge (as we had this functionality working on a different branch). This bug has since been resolved in the aesthetics branch.
 
 ### Who did what
 
