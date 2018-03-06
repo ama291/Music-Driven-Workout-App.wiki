@@ -25,7 +25,10 @@ At any point you may quit the workout with the quit button in the top right corn
 
 The backend also implemented functionality to store information about in progress and saved workouts, but we were not able to develop the front end for this in time. Were this functionality to be added, a user would be able to pause or save a workout and return to it later. Upon pausing a workout, the user could exit the workout and view it in the In Progress section of their workout history, and clicking on a workout in that section would return them to that workout at the exercise they had paused on. Upon completing a workout, the user would have the option to save the workout (if it had not already been saved previously) and could then view it in the Saved section of their workout history. In this view, the user could also un-save a workout. Clicking a workout in this section would bring them to the beginning of the workout, unless there was already an in progress version of the workout in which case the user would be instructed to either complete or quit the in progress version of the workout before beginning a new one.
 
+# **Goals and Themes**
+To view your goals, click the "Goals" button on the main menu. 
 
+To view your themes, click the "Themes" button on the main menu. 
 # **Logout**
 
 Pressing the logout button on the main menu will log you out of and close the app.
