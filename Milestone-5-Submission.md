@@ -1,11 +1,11 @@
-Login
+**Login**
 
 When opening the app, the user is presented with a login page that has one button. The user must click the button once and wait for the safari page for the Spotify login to completely load. Then once it is fully loaded they must log in with their Spotify information (username and password); the user must wait for the Safari page (and cannot click the "Continue" button that may briefly appear). The user must have a Spotify Premium account to play music from Spotify. Larissa has Spotify Premium and has made her account available for testing. Please use the username cloptla and password softcon when logging in, unless there is another Spotify Premium account you would like to use.
 
 After logging in and saying "Okay" to connecting Spotify with our app, a pop up will appear that asks if you want to open the page in the app and the user must hit "Open" once. The user cannot log in multiple times or say "Cancel" to opening the page in our app. Once they are logged in, another screen will appear with a "Continue" button, and the user must click that once. Then, if the user is already in our database, they will proceed to the main menu, and if not, they must first go through the "Create User" process, where they must input valid, positive integers for Height, Weight, and Year. Please note that the information related to Larissa's account is already in the database, so using her account will bring you directly to the main menu.
 
 
-Working Out
+**Working Out**
 
 To get a workout, first click the workout button in the main menu. This brings you to a page where you make selections about various aspects of the workout. If you do not want to do a workout at this time, you can press the back button to return to the main menu. Otherwise, you can begin filling out the options to personalize your workout.
 
@@ -26,6 +26,6 @@ At any point you may quit the workout with the quit button in the top right corn
 The backend also implemented functionality to store information about in progress and saved workouts, but we were not able to develop the front end for this in time. Were this functionality to be added, a user would be able to pause or save a workout and return to it later. Upon pausing a workout, the user could exit the workout and view it in the In Progress section of their workout history, and clicking on a workout in that section would return them to that workout at the exercise they had paused on. Upon completing a workout, the user would have the option to save the workout (if it had not already been saved previously) and could then view it in the Saved section of their workout history. In this view, the user could also un-save a workout. Clicking a workout in this section would bring them to the beginning of the workout, unless there was already an in progress version of the workout in which case the user would be instructed to either complete or quit the in progress version of the workout before beginning a new one.
 
 
-Logout
+**Logout**
 
 Pressing the logout button on the main menu will log you out of and close the app.
