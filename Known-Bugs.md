@@ -11,7 +11,7 @@
   - This is not necessarily a bug, but Spotify recommendations are pulled on an exercise by exercise basis, with the same themes applied to each exercise. So if exercises have similar BPMs and are using the same themes, they are likely to get similar songs. We were focusing on functionality first before creating a more advanced algorithm.
 * Again, not a bug but something worthy to note, the filters you choose may not yield any exercises from the database resulting in an empty workout. In that case, press the back button and try a new set of filters.
 * After you quit/complete a single workout, the workout button on the main menu is hidden until you close and restart the app, since we couldn't figure out how to share the Spotify player across multiple workouts. This is intentional.
-* Going to add a theme after quitting/completing a workout causes the app to crash.
+* Going to add a theme after quitting/completing a workout causes the app to crash, likely because both rely on Spotify functionality.
 
 # Fitness Test
 
