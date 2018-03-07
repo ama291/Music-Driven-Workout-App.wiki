@@ -69,9 +69,11 @@ We worked closely with the Workouts and Frontend teams to add Spotify functional
 
 ### Who Did What
 
-Julia worked on the Goals and Themes UIs, ensuring that users could see their current goals/themes as they are in the database in the main "Goals" and "Themes pages, and smooth navigation between those pages, add goal/theme pages, and the main menu. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their Spotify username is connected to an existing user in the database. She also worked with the Spotify iOS SDK to enable and control Spotify playback in the iOS app during a workout (play, pause, skip) and on querying the Spotify API when searching for artists to add to themes, and generating the results in a usable format.
+Both Julia and Jessica worked on implementing backend functionality, as described in previous documentation.
 
-Jessica worked on the UI for Themes (ThemesMenuViewController and ThemesAddViewController) to allow a user to navigate between their list of current themes in the database, and connecting the Add/Remove Goals and Themes functionality to the iOS app. 
+Julia worked on the Goals/Themes UIs, ensuring that users could see their current goals/themes as they are in the database in the main "Goals"/"Themes pages, and smooth navigation between those pages, add goal/theme pages, and the main menu. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their Spotify username is connected to an existing user in the database. She also worked with the Spotify iOS SDK to enable and control Spotify playback in the iOS app during a workout (play, pause, skip) and on querying the Spotify API when searching for artists to add to themes, and generating the results in a usable format.
+
+Jessica worked on the UI for Themes (ThemesMenuViewController and ThemesAddViewController) to allow a user to navigate between their list of current themes in the database, and connecting the Add/Remove Goals and Themes functionality to the iOS app. She also worked on writing API calls for Goals and Themes. 
 
 
 
