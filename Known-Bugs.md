@@ -12,5 +12,8 @@
 # Goals and Themes
 * As we mentioned in the Final Design Document, the user may have to refresh the page/hit the "Add" button more than once in order to see new goals/themes added to the "My Goals"/"Themes" pages, and similarly may need to refresh the page in order to see goals/themes removed from the main pages and hit the "Delete" button more than once; they can easily do this by navigating away from the "My Goals"/"Themes" pages and then going back.
 * The number of workouts the user can assign to themes does not actually limit the number of workouts the user can use the theme for.
+* On some devices the keyboard may not close after typing the theme or goal name. You can test goals and themes on the simulator if this is the case. 
 
 # Working Out
+* You can only work out once per login sessions. This is due to Spotify API usage restrictions.
+* From the front end, workouts are not full
