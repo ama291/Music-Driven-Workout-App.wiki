@@ -27,7 +27,7 @@
 * Though the backend was complete for maintaining a user’s workout history (i.e. saved and in progress workouts), we did not have sufficient time to incorporate this into the front end. This means a user is not able to leave a workout incomplete or save a workout. 
 * This is implemented, but not fully complete: currently a user can only do one workout (after quitting/completing the workout the workout button will be hidden), this is because there can only be one Spotify player in the app, and we haven’t yet figured out how to share that player across multiple workouts.
 * In our very first submission, we mentioned having warm up, main, and cool down phases as well as potentially repeated sets in the workout. We elected to not include these components, deciding that it was sufficient to provide just the main workout. 
-* Note: you can read about our known bugs
+* Note: you can read about our known bugs to see what was implemented but not fully debugged
 
 ## Non-proposed functionality
 * We did not introduce any non-proposed functionality.
