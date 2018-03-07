@@ -10,6 +10,8 @@ Click on the Music-Driven-Workout-App project on the top of the folder view and 
 
 You should now be able to build the app and run it on your device. You may need to go to Settings->General->Device Management and accept the certificate for the Apple ID.
 
+You may also use the Xcode simulator to run the app, we suggest the iPhone 8 simulator. However, if you use the simulator, you will not be able to do fitness testing.
+
 # **Login**
 
 When opening the app, the user is presented with a login page that has one button. The user must click the button once and wait for the safari page for the Spotify login to completely load. Then once it is fully loaded they must log in with their Spotify information (username and password); the user must wait for the Safari page (and cannot click the "Continue" button that may briefly appear). The user must have a Spotify Premium account to play music from Spotify. Larissa has Spotify Premium and has made her account available for testing. Please use the username cloptla and password softcon when logging in, unless there is another Spotify Premium account you would like to use.
