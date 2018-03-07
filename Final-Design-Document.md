@@ -52,6 +52,26 @@
   - added finishing touches to the WorkExerciseViewController
   - handled most of the documentation for workouts
 
+## What Is Implemented
+In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In calibrating an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the fitness test, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional exercises are recommended from the category of their choice. When the user is working out, a rate for each exercised is used to determine the tempo of music to be recommended, determined by the following algorithm:
+
+1. If the user has a calibration saved for this exercise, then this rate is used.
+2. If not, if the user has fitness tests for this exercise, then these times are used, scaled by a factor (around 80%) to account for how they may be pushing themselves harder in a 60 second fitness test than they want to be in the entire duration of a workout.
+3. If not, if there are calibration or fitness test results for other users for this exercise in the database, then a weighted average of these is used to determine the rate, again with a scale for the fitness test.
+4. There is a default value for each exercise in the database, chose by Larissa and Manasvi based on external research. This is used if there are no saved test results for a given exercise.
+A multiple of this rate is then passed to the spotify API to determine the rate of the workout.
+
+
+## What Is Not Implemented
+The features themselves are there, though there is some front end functionality we didn’t get to. See known bugs for more details on things we would like to fix.  
+
+## Non-proposed Functionality
+Calibration was not a part of the original proposal. We decided to add it, because it is easier to implement from the front end, so it gave us a place to start. And since this time is used exactly for recommending songs, you can get a more accurate sense of how good our music recommendations are for acceptance tests.
+
+## Who Did What
+Lucy and Gregory were working on this feature. In the first iteration, Lucy worked on implementing routes for selecting a fitness test and tracking and un-tracking exercises, while Gregory developed the algorithm that determines frequency of the exercise from the motion sensing data. In the beginning of the second iteration, Lucy added back end functionality for the Calibration feature, and Gregory improved the frequency detection algorithm. The second week of this iteration, we worked together to complete the front end for the calibration and fitness test features.
+
+
 # **Goals, Themes, Competitions**
 
 ### What is implemented 
