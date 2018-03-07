@@ -5,7 +5,7 @@ Open the project file iOS/Music-Driven-Workout-App/Music-Driven-Workout-App.xcod
 
 Plug in your device and make sure you can select it as a build target: https://www.dropbox.com/s/31nogimrsm2tzbv/Screen%20Shot%202018-03-01%20at%201.14.23%20PM.png?dl=0
 
-Click on the Music-Driven-Workout-App project on the top of the folder view and under Signing, add our Apple ID softconmusicapp2@uchicago.edu as a team. You also need to change the bundle id to UC.Music-Driven-Workout-App-2 because we reached the device limit on our original apple id. 
+Click on the Music-Driven-Workout-App project on the top of the folder view and under Signing, add our Apple ID softconmusicapp2@uchicago.edu as a team. You also need to change the bundle id to UC.Music-Driven-Workout-App-2 because we reached the device limit on our original Apple ID. 
  https://www.dropbox.com/s/dvuvu7uj2g1zsxv/Screen%20Shot%202018-03-01%20at%201.25.41%20PM.png?dl=0
 
 You should now be able to build the app and run it on your device. You may need to go to Settings->General->Device Management and accept the certificate for the Apple ID.
