@@ -27,3 +27,4 @@
 * The number of workouts the user can assign to themes does not actually limit the number of workouts the user can use the theme for.
 * On some devices the keyboard may not close after typing the theme or goal name. You can test goals and themes on the simulator if this is the case. 
 * Add Theme will crash if the user attempts to add a theme after ending a workout.
+* In the Add Theme scene, the app will crash if a user taps on the Spotify Search Bar then hits Go without entering anything. If they just hit Go on a blank query without tapping on the Spotify Search Bar, then it should operate fine. If they type anything into the Search Bar before hitting Go, it should operate fine.
