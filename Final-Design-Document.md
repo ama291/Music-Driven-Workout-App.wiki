@@ -1,6 +1,6 @@
 # **Workouts**
 
-## What is implemented
+### What is implemented
 * All of the backend was completed for workouts, including
   - Getting a workout based on a set of filters, with songs paired to each exercise based on bpm (which is mapped from rpm) and a set of recommendation seeds (from themes or Spotify workout category playlists)
   - Starting a new workout or a saved workout (i.e. adding the workout to the user’s in progress workouts)
@@ -23,16 +23,16 @@
   - Quitting or completing a workout and returning to the main menu
 * Note: more detailed notes about the front end for workouts can be found in the README page in the Wiki
 
-## What is not implemented
+### What is not implemented
 * Though the backend was complete for maintaining a user’s workout history (i.e. saved and in progress workouts), we did not have sufficient time to incorporate this into the front end. This means a user is not able to leave a workout incomplete or save a workout. 
 * This is implemented, but not fully complete: currently a user can only do one workout (after quitting/completing the workout the workout button will be hidden), this is because there can only be one Spotify player in the app, and we haven’t yet figured out how to share that player across multiple workouts.
 * In our very first submission, we mentioned having warm up, main, and cool down phases as well as potentially repeated sets in the workout. We elected to not include these components, deciding that it was sufficient to provide just the main workout. 
 * Note: you can read about our known bugs to see what was implemented but not fully debugged
 
-## Non-proposed functionality
+### Non-proposed functionality
 * We did not introduce any non-proposed functionality.
 
-## Who did what
+### Who did what
 * Manasvi and Larissa
   - added necessary columns to the exercises table in the database (duration range, increment, rpm, and bpm)
 * Manasvi
@@ -52,9 +52,9 @@
   - added finishing touches to the WorkExerciseViewController
   - handled most of the documentation for workouts
 
-# Fitness Test
+# **Fitness Test**
 
-## What Is Implemented
+### What Is Implemented
 In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In calibrating an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the fitness test, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional exercises are recommended from the category of their choice. When the user is working out, a rate for each exercised is used to determine the tempo of music to be recommended, determined by the following algorithm:
 
 1. If the user has a calibration saved for this exercise, then this rate is used.
@@ -63,13 +63,13 @@ In this iteration, we finished implementing a back end for the calibration featu
 4. There is a default value for each exercise in the database, chose by Larissa and Manasvi based on external research. This is used if there are no saved test results for a given exercise.
 A multiple of this rate is then passed to the spotify API to determine the rate of the workout.
 
-## What Is Not Implemented
+### What Is Not Implemented
 We didn't implement a display for previous tracked exercises. This is a mostly aesthetic feature that we didn't have time to get to. Additionally, at one point we were considering using heart rate data to reward the user if they are in their target heart range during a cardio workout. This would have been a fairly involved feature, and we didn't have time to get to it.
 
-## Non-proposed Functionality
+### Non-proposed Functionality
 Calibration was not a part of the original proposal. We decided to add it, because it is easier to implement from the front end, so it gave us a place to start. And since this time is used exactly for recommending songs, you can get a more accurate sense of how good our music recommendations are for acceptance tests.
 
-## Who Did What
+### Who Did What
 Lucy and Gregory were working on this feature. In the first iteration, Lucy worked on implementing routes for selecting a fitness test and tracking and un-tracking exercises, while Gregory developed the algorithm that determines frequency of the exercise from the motion sensing data. In the beginning of the second iteration, Lucy added back end functionality for the Calibration feature, and Gregory improved the frequency detection algorithm. The second week of this iteration, we worked together to complete the front end for the calibration and fitness test features.
 
 
@@ -87,7 +87,7 @@ Association of goals with specific muscle groups and categories was also not imp
 
 We worked closely with the Workouts and Frontend teams to add Spotify functionality to the app, creating the login screen and connecting it to API calls so that the user can login with Spotify only rather than having to login with Spotify and then enter a username and password that is associated with the app's database as well. We worked on initializing the player, and playing, pausing, and switching tracks in the app.
 
-## Non-proposed functionality
+### Non-proposed functionality
 * We did not introduce any non-proposed functionality.
 
 ### Who Did What
