@@ -52,6 +52,8 @@
   - added finishing touches to the WorkExerciseViewController
   - handled most of the documentation for workouts
 
+# Fitness Test
+
 ## What Is Implemented
 In this iteration, we finished implementing a back end for the calibration feature, and implemented a front end for both calibration and fitness test. In calibrating an exercise, a user does the exercise for 60 seconds at the rate at which they would like to work out at. If they choose to save this rate, then it is used as the exact frequency for determining workout recommendations. In the fitness test, a user does the exercise for 60 seconds as fast as they can. This allows a user to push themselves and see improvements over time on exercises which they are tracking. Each fitness test, they are given options to test on exercises that they are tracking, and additional exercises are recommended from the category of their choice. When the user is working out, a rate for each exercised is used to determine the tempo of music to be recommended, determined by the following algorithm:
 
@@ -61,9 +63,8 @@ In this iteration, we finished implementing a back end for the calibration featu
 4. There is a default value for each exercise in the database, chose by Larissa and Manasvi based on external research. This is used if there are no saved test results for a given exercise.
 A multiple of this rate is then passed to the spotify API to determine the rate of the workout.
 
-
 ## What Is Not Implemented
-The features themselves are there, though there is some front end functionality we didn’t get to. See known bugs for more details on things we would like to fix.  
+We didn't implement a display for previous tracked exercises. This is a mostly aesthetic feature that we didn't have time to get to. Additionally, at one point we were considering using heart rate data to reward the user if they are in their target heart range during a cardio workout. This would have been a fairly involved feature, and we didn't have time to get to it.
 
 ## Non-proposed Functionality
 Calibration was not a part of the original proposal. We decided to add it, because it is easier to implement from the front end, so it gave us a place to start. And since this time is used exactly for recommending songs, you can get a more accurate sense of how good our music recommendations are for acceptance tests.
