@@ -1,1 +1,1 @@
-Welcome to the Music-Driven-Workout-App wiki!
+Welcome to the Music-Driven-Workout-App wiki! The README page describes how to test and use our app, and the Final Design Document page is a summary of what was/wasn't implemented, and how work was distributed.
