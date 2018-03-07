@@ -37,8 +37,10 @@
   - added necessary columns to the exercises table in the database (duration range, increment, rpm, and bpm)
 * Manasvi
   - wrote the unit tests for the Workout class
-  - wrote the getBPM function in the Workout class
+  - wrote the getBPM function in the Workout class 
   - wrote the acceptance tests for milestone 3b
+  - wrote the unit tests for milestone 4a
+
 * Larissa 
   - wrote the unit tests for the workout-related functions in the User class and in driver.py
   - implemented all workout-related functions in the User class, all workout-related functions in driver.py, and all functions in the Workout class (including workout generation and music recommendation algorithms) except for getBPM
