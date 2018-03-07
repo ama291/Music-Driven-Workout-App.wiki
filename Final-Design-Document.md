@@ -58,9 +58,9 @@ We implemented most of the functionality we planned on, minus competitions, and 
 
 ### What is not implemented
 
-We have the backend functionality for viewing, adding and deleting goals, themes, and competitions, created API routes for viewing, adding and removing goals and themes that interact with the database, and goals and themes functionality into the iOS application so users can view, add, and delete their current goals and themes.
+We have the backend functionality for viewing, adding and deleting goals, themes, and competitions, created API routes for viewing, adding and removing goals and themes that interact with the database, and goals and themes functionality into the iOS application so users can view, add, and delete their current goals and themes. 
 
-We did not implement competitions in the application, since it was low priority from the beginning, and there were higher priority tasks (i.e. Spotify integration was prioritized above competitions)
+We did not implement competitions in the application, since it was low priority from the beginning, and there were higher priority tasks (i.e. Spotify integration was prioritized above competitions). Association of goals with specific muscle groups and categories was also not implemented, and the number of workouts associated with a theme does not actually limit the number of workouts the theme can be used for.  
 
 We worked closely with the Workouts and Frontend teams to add Spotify functionality to the app, creating the login screen and connecting it to API calls so that the user can login with Spotify only rather than having to login with Spotify and then enter a username and password that is associated with the app's database as well. We worked on initializing the player, and playing, pausing, and switching tracks in the app.
 
@@ -74,7 +74,3 @@ Both Julia and Jessica worked on implementing backend functionality, as describe
 Julia worked on the Goals/Themes UIs, ensuring that users could see their current goals/themes as they are in the database in the main "Goals"/"Themes pages, and smooth navigation between those pages, add goal/theme pages, and the main menu. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their Spotify username is connected to an existing user in the database. She also worked with the Spotify iOS SDK to enable and control Spotify playback in the iOS app during a workout (play, pause, skip) and on querying the Spotify API when searching for artists to add to themes, and generating the results in a usable format.
 
 Jessica worked on the UI for Themes (ThemesMenuViewController, ThemesAddViewController, ThemesViewController) and the UI for Goals (GoalsMenuViewContoller, GoalsAddViewController, GoalViewController) to allow a user to navigate between their list of current themes/goals in the database. She also worked on connecting the Add/Remove Goals and Themes API functionality to the iOS app and worked on writing API calls for Goals and Themes. 
-
-
-
-
