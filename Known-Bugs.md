@@ -10,5 +10,6 @@
 * We don't yet have a text description of the app.
 
 # Goals and Themes
+* As we mentioned in the Final Design Document, the user may have to refresh the page/hit the "Add" button more than once in order to see new goals/themes added to the "My Goals"/"Themes" pages, and similarly may need to refresh the page in order to see goals/themes removed from the main pages and hit the "Delete" button more than once; they can easily do this by navigating away from the "My Goals"/"Themes" pages and then going back.
 
 # Working Out
