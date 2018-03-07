@@ -58,9 +58,9 @@ We implemented most of the functionality we planned on, minus competitions, and 
 
 ### What is not implemented
 
-We have the backend functionality for viewing, adding and deleting goals, themes, and competitions, created API routes for viewing, adding and removing goals and themes that interact with the database, and goals and themes functionality into the iOS application so users can view, add, and delete their current goals and themes. 
+We did not implement competitions. This feature was lower priority since it is not required for the integration of the main features of the app. The most important part of our work was themes, since it is necessary integration with workouts, so we wanted to focus on connecting themes with the Spotify API. 
 
-We did not implement competitions in the application, since it was low priority from the beginning, and there were higher priority tasks (i.e. Spotify integration was prioritized above competitions). Association of goals with specific muscle groups and categories was also not implemented, and the number of workouts associated with a theme does not actually limit the number of workouts the theme can be used for.  
+Association of goals with specific muscle groups and categories was also not implemented on the front end, and the number of workouts associated with a theme does not actually limit the number of workouts the theme can be used for.  
 
 We worked closely with the Workouts and Frontend teams to add Spotify functionality to the app, creating the login screen and connecting it to API calls so that the user can login with Spotify only rather than having to login with Spotify and then enter a username and password that is associated with the app's database as well. We worked on initializing the player, and playing, pausing, and switching tracks in the app.
 
