@@ -50,7 +50,25 @@
   - added finishing touches to the WorkExerciseViewController
   - handled most of the documentation for workouts
 
+# **Goals, Themes, Competitions**
 
+### What is implemented 
+
+We implemented most of the functionality we planned on, minus competitions, and with the addition of Spotify integration. Users can view their current goals and themes by going to the "Goals" and "Themes" pages from the main menu. They can also go to the "Add Goal" and "Add Theme" pages to add goals and themes, and select specific goals and themes to remove. To add a theme, users can enter a query in the search bar on the "Add Theme" page that uses the Spotify API to find relevant artists. 
+
+### What is not implemented
+
+While we have the backend functionality for viewing, adding and deleting goals, themes, and competitions, and created API routes for viewing, adding and removing goals and themes that interact with the database, goals and themes functionality into the iOS application, so they can view, add, and delete their current goals and themes.
+
+We did not implement competitions in the application, since it was low priority from the beginning, and there were higher priority tasks (i.e. Spotify integration was prioritized above competitions)
+
+We worked closely with the Workouts and Frontend teams to add Spotify functionality to the app, creating the login screen and connecting it to API calls so that the user can login with Spotify only rather than having to login with Spotify and then enter a username and password that is associated with the app's database as well. We worked on initializing the player, and playing, pausing, and switching tracks in the app.
+
+### Who Did What
+
+Julia worked on the Goals and Themes UIs, ensuring that users could see their current goals/themes as they are in the database in the main "Goals" and "Themes pages, and smooth navigation between those pages, add goal/theme pages, and the main menu. She also worked on the app's login process and using the Spotify iOS SDK so that users can login to Spotify and either go through the "Create User" process or proceed to the main menu depending on whether or not their Spotify username is connected to an existing user in the database. She also worked with the Spotify iOS SDK to enable and control Spotify playback in the iOS app during a workout (play, pause, skip) and on querying the Spotify API when searching for artists to add to themes, and generating the results in a usable format.
+
+Jessica worked on the UI for Themes (ThemesMenuViewController and ThemesAddViewController) to allow a user to navigate between their list of current themes in the database, and connecting the Add/Remove Goals and Themes functionality to the iOS app. 
 
 
 
