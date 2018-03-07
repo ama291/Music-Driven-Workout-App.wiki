@@ -7,7 +7,7 @@
 
 * Workout selection page does not resize for list of categories versus list of muscle groups.
 * Applying themes to a workout
-  - There is a picker for selecting themes to apply to the workout, but it is taking the last index instead of the one selected for a yet undetermined reason.
+  - There is a picker for selecting themes to apply to the workout, but it is taking the last index instead of the one selected. This was a very last-minute bug that we didn't have time to fix. You can test how it works for different themes by adding and removing themes.
   - This is not necessarily a bug, but Spotify recommendations are pulled on an exercise by exercise basis, with the same themes applied to each exercise. So if exercises have similar BPMs and are using the same themes, they are likely to get similar songs. We were focusing on functionality first before creating a more advanced algorithm.
 * Again, not a bug but something worthy to note, the filters you choose may not yield any exercises from the database resulting in an empty workout. In that case, press the back button and try a new set of filters.
 * After you quit/complete a single workout, the workout button on the main menu is hidden until you close and restart the app, since we couldn't figure out how to share the Spotify player across multiple workouts. This is intentional.
@@ -27,7 +27,3 @@
 * The number of workouts the user can assign to themes does not actually limit the number of workouts the user can use the theme for.
 * On some devices the keyboard may not close after typing the theme or goal name. You can test goals and themes on the simulator if this is the case. 
 * Add Theme will crash if the user attempts to add a theme after ending a workout.
-
-# Working Out
-* You can only work out once per login sessions. This is due to Spotify API usage restrictions.
-* The workout will always be started with the last theme on the list, or "Any" if there are no themes on the list. This was a very last-minute bug that we didn't have time to fix. You can test how it works for different themes by adding and removing themes.
