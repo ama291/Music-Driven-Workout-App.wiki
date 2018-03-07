@@ -16,4 +16,4 @@
 
 # Working Out
 * You can only work out once per login sessions. This is due to Spotify API usage restrictions.
-* From the front end, workouts are not full
+* From the front end, workouts are not fully integrated with themes.
