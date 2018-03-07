@@ -2,6 +2,12 @@
 
 # Fitness Test
 
+* If there are no exercises in the database for a given combination of category and equipment, then an empty list is returned on the next page and the user must go back to restart.
+* The app will crash at the Test Exercise page on the simulator since it is not receiving motion data.
+* The Python backend function assumes that the user selects a non-empty list of tracked exercises, and we realized this too late to fix it. Since we need to allow the user to select no tracked exercises their first time using the app, we fixed this by hard-coding that a certain exercise (id = 144) would be chosen if they don’t choose any tracked exercises.
+* Loading the Checkpoint page is really slow.
+* We don't yet have a text description of the app.
+
 # Goals and Themes
 
 # Working Out
