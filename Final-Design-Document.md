@@ -127,4 +127,12 @@ The app. Created an aesthetic, easy-to-use interface for:
 * Profile
   - There was an initial proposal to have a scene that displayed all of the user's information including total workouts completed, their Spotify ID, their username, etc... This feature was rather low priority on our implementation list as it was not a crucial feature for the app. 
 
-###Who did what
+### Who did what
+The Front End was mainly managed by Alex and Chris with a lot of coding help from the other subgroups.
+* Chris
+  - File structure of .storyboard, .swift, and image files in the XCode IDE
+  - Separation of Storyboards to enable parallel workflow.
+  - Creation of the Global class which allows for easy passing of global variables and methods throughout all the scenes
+  - Wrote a lot of the code for WorkSelectionViewController
+  - Managed segues and storyboard projections
+* Alex
