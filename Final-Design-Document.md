@@ -100,9 +100,31 @@ Jessica worked on the UI for Themes (ThemesMenuViewController, ThemesAddViewCont
 
 # **Front End & Infrastructure**
 ### Implemented
+The app. Created an aesthetic, easy-to-use interface for:
+* Login Screen
+* Workouts
+* Fitness Tests and Calibration Exercises
+* Goals and Themes
+
+### Workflow
+1. Learn Swift and XCode
+2. Create the <a href=https://docs.google.com/drawings/d/1D-Ky7AeJO76EZFbQIF8An-GPB5pjLO9zqRpSkIncV6Q/edit>Design Blueprint</a>
+3. Create all of the Storyboards and Scenes
+4. Parallelize the workflow
+  - XCode has an annoying feature where you can't merge storyboard changes. In order to make it so that multiple people could develop the App at the same time, it was necessary for us to divide our single Storyboard up into separate Storyboards, each representing one "flow" through the app.
+  - We followed this <a href=https://www.newventuresoftware.com/blog/organizing-xcode-projects-using-multiple-storyboards> Helpful Tutorial </a>
+5. Code/Implement
+
+### Challenges
+* Making API Calls in Swift
+* Parsing JSON in Swift
+* Dynamically Filling Tables
+* Spotify Implementation
 
 ### Not Implemented
-
-### Non-proposed Functionality
+* Saved Workouts
+  - There was not enough time for us to reliably implement the user interface for saving and resuming saved workouts
+* Profile
+  - There was an initial proposal to have a scene that displayed all of the user's information including total workouts completed, their Spotify ID, their username, etc... This feature was rather low priority on our implementation list as it was not a crucial feature for the app. 
 
 ###Who did what
