@@ -1,5 +1,18 @@
 # Login
 
+* This isn't necessarily a bug, but it should be reiterated that you must login with a Spotify Premium account if you want playback to work during workouts.
+* When filling out the "Create User" page, you must input valid, positive integers for Height, Weight, and Year.
+
+# Workouts
+
+* Workout selection page does not resize for list of categories versus list of muscle groups.
+* Applying themes to a workout
+  - There is a picker for selecting themes to apply to the workout, but it is taking the last index instead of the one selected for a yet undetermined reason.
+  - This is not necessarily a bug, but Spotify recommendations are pulled on an exercise by exercise basis, with the same themes applied to each exercise. So if exercises have similar BPMs and are using the same themes, they are likely to get similar songs. We were focusing on functionality first before creating a more advanced algorithm.
+* Again, not a bug but something worthy to note, the filters you choose may not yield any exercises from the database resulting in an empty workout. In that case, press the back button and try a new set of filters.
+* After you quit/complete a single workout, the workout button on the main menu is hidden until you close and restart the app, since we couldn't figure out how to share the Spotify player across multiple workouts. This is intentional.
+* Going to add a theme after quitting/completing a workout causes the app to crash.
+
 # Fitness Test
 
 * If there are no exercises in the database for a given combination of category and equipment, then an empty list is returned on the next page and the user must go back to restart.
