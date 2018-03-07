@@ -16,4 +16,4 @@
 
 # Working Out
 * You can only work out once per login sessions. This is due to Spotify API usage restrictions.
-* From the front end, workouts are not fully integrated with themes.
+* The workout will always be started with the last theme on the list, or "Any" if there are no themes on the list. This was a very last-minute bug that we didn't have time to fix. You can test how it works for different themes by adding and removing themes.
