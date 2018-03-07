@@ -133,6 +133,13 @@ The Front End was mainly managed by Alex and Chris with a lot of coding help fro
   - File structure of .storyboard, .swift, and image files in the XCode IDE
   - Separation of Storyboards to enable parallel workflow.
   - Creation of the Global class which allows for easy passing of global variables and methods throughout all the scenes
-  - Wrote a lot of the code for WorkSelectionViewController
+  - Wrote a lot of the code for WorkSummaryViewController
   - Managed segues and storyboard projections
 * Alex
+  - Server configuration
+  - Set up Python Virtualenv and shell scripts for running the project
+  - Created the Flask API and set up multi-thread workers using Gunicorn and Nginx
+  - Set up the SQLite database and created the API for queries
+  - Set up Jenkins for continuous integration and database backups
+  - Front end API HTTP requests, JSON parsing, View data sharing, and the displaying of data in the UI, with a focus on the Workouts scenes
+  - Wrote a lot of the code for WorkSelectionViewController and WorkExerciseViewController
