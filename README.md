@@ -39,6 +39,16 @@ At any point you may quit the workout with the quit button in the top right corn
 
 The backend also implemented functionality to store information about in progress and saved workouts, but we were not able to develop the front end for this in time. Were this functionality to be added, a user would be able to pause or save a workout and return to it later. Upon pausing a workout, the user could exit the workout and view it in the In Progress section of their workout history, and clicking on a workout in that section would return them to that workout at the exercise they had paused on. Upon completing a workout, the user would have the option to save the workout (if it had not already been saved previously) and could then view it in the Saved section of their workout history. In this view, the user could also un-save a workout. Clicking a workout in this section would bring them to the beginning of the workout, unless there was already an in progress version of the workout in which case the user would be instructed to either complete or quit the in progress version of the workout before beginning a new one.
 
+# Fitness Test and Calibration
+
+## Calibration
+
+You can select Calibrate and you will be prompted to select a category, muscle group, and equipment. Next you will be told to select an exercise that meets all of these criteria. You will then be given a description of that exercise in the form of an image, and told to do it at your own pace for 60 seconds. On the next screen you should hold your phone as you do the exercise for 60 seconds at workout pace. This will take you to a calibration complete page which allows you to save your time or redo the calibration, or return to Home without saving by pressing Done.
+
+## Fitness Test
+
+In the fitness test, you can select a category and a number of exercises. You will then be given a list of exercises you are tracking from that category, and you can select some. The test will be the selected exercises as well as others chosen randomly from the category. For each exercise, you will be shown a description. When you press Begin, you do the exercise as fast as you can for 60 seconds. When you finish, it will show you a time and allow you to track or untrack this exercise, depending on if it is already there. When you are done with all exercises, you will be taken to a finished scene and allowed to return to Home.
+
 # **Goals and Themes**
 To view your goals, click the "Goals" button on the main menu. You can view a list of current goals on the "My Goals" page it brings you to and also click "Add Goal" to add a goal. If you do not enter a name, the goal will not be added. The added goal should appear in the "My Goals" page, though you may need to navigate away from the page and back to refresh the page more quickly and see the added goal. You can tap a specific goal in the list of goals on the main "My Goals" page to go to another page that describes that specific goal, where you can press the 'Delete' button at the bottom to delete it (there may be some lag in loading the specific goal page and you may need to tap it more than once, or navigate away from "My Goals" and back to it to see the goal removed), or tap the "Back" button to go back to the "My Goals" page. On the main "My Goals" page, you can also tap "Back" to go back to the main menu. 
 
